@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemesanan dan Pembelian - Gudang Kelompok 1</title>
+    <link rel="stylesheet" href="Assets/style.css">
+    <link rel="stylesheet" href="../global-style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>Gudang Kelompok 1</h1>
+            <nav>
+                <ul>
+                    <li><a href="../halamanHomepageFixed/index.php">Home</a></li>
+                    <li><a href="../halamanInventoryFixed/index.php">Inventory</a></li>
+                    <li><a href="../halamanHomepageFixed/index.php#laporan-analisis">Laporan</a></li>
+                    <li><a href="../halamanHomepageFixed/index.php#barcode-qr">Barcode</a></li>
+                    <li><a href="../halamanHomepageFixed/index.php#pembelian">Pembelian</a></li>
+                    <li><a href="../halamanHomepageFixed/index.php#checkout">Checkout</a></li>
+                    <li><a href="../halamanLoginFixed/index.php">Logout</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="pemesanan-pembelian">
+        <div class="container">
+            <h2>Pemesanan dan Pembelian</h2>
+            <div class="order-form">
+                <h3>Form Pemesanan Barang Baru</h3>
+                <form id="orderForm">
+                    <label for="namaBarang">Nama Barang:</label>
+                    <select id="namaBarang" required>
+                        <option value="" disabled selected>Pilih Barang</option>
+                    </select>
+
+                    <label for="kategori">Kategori:</label>
+                    <input type="text" id="kategori" readonly>
+
+                    <label for="jumlah">Jumlah:</label>
+                    <input type="number" id="jumlah" placeholder="Masukkan jumlah" required min="1">
+
+                    <label for="supplier">Supplier:</label>
+                    <input type="text" id="supplier" placeholder="Masukkan nama supplier" required>
+
+                    <button type="submit" class="cta-button">Pesan Barang</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", async function () {
+            const namaBarangSelect = document.getElementById("namaBarang");
+            const kategoriInput = document.getElementById("kategori");
+
+            const response = await fetch('get_inventory.php');
+            const inventory = await response.json();
+            inventory.forEach(item => {
+                const option = document.createElement("option");
+                option.value = item.id;
+                option.textContent = item.item_name;
+                option.setAttribute("data-category", item.category);
+                namaBarangSelect.appendChild(option);
+            });
+
+            namaBarangSelect.addEventListener("change", function () {
+                const selectedOption = namaBarangSelect.options[namaBarangSelect.selectedIndex];
+                kategoriInput.value = selectedOption.getAttribute("data-category");
+            });
+
+            document.getElementById("orderForm").addEventListener("submit", async function (e) {
+                e.preventDefault();
+                const itemId = namaBarangSelect.value;
+                const jumlah = document.getElementById("jumlah").value;
+                const supplier = document.getElementById("supplier").value;
+
+                const response = await fetch('update_inventory.php', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ itemId, jumlah, supplier }),
+                });
+
+                if (response.ok) {
+                    alert("Pesanan berhasil ditambahkan!");
+                    location.reload();
+                } else {
+                    alert("Gagal memproses pesanan.");
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

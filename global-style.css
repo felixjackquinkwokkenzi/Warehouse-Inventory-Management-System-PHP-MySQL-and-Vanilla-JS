@@ -1,0 +1,146 @@
+/* Global Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+    color: #333;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Media Query untuk Layar Kecil */
+@media (max-width: 768px) {
+    .header nav ul {
+        flex-direction: row; /* Tetap horizontal */
+        flex-wrap: wrap; /* Bungkus elemen jika terlalu panjang */
+        gap: 10px; /* Jarak lebih kecil */
+    }
+
+    .header nav a {
+        padding: 6px 10px; /* Kurangi padding */
+        font-size: 12px; /* Ukuran font lebih kecil */
+    }
+}
+
+/* Button Styles */
+.cta-button {
+    display: inline-block;
+    background: linear-gradient(120deg, #6b4f3d, #8a6d56);
+    color: #fff;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.cta-button:hover {
+    background: linear-gradient(120deg, #8a6d56, #6b4f3d);
+    transform: scale(1.05);
+}
+
+/* Card Animation */
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    animation: fadeIn 0.7s ease-in-out;
+}
+
+table th, table td {
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+table th {
+    background: linear-gradient(120deg, #6b4f3d, #8a6d56);
+    color: #fff;
+    font-weight: bold;
+}
+
+table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+table tr:hover {
+    background: #f1f1f1;
+    transition: background-color 0.3s ease;
+}
+
+/* Footer Styles */
+footer {
+    background: linear-gradient(120deg, #6b4f3d, #8a6d56);
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 20px;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Input Animation */
+input, select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 100%;
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus {
+    border-color: #6b4f3d;
+    box-shadow: 0 0 8px rgba(107, 79, 61, 0.5);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .header nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    table th, table td {
+        font-size: 14px;
+    }
+}

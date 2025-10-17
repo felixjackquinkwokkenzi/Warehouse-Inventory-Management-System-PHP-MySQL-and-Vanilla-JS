@@ -1,0 +1,131 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url('images/background.jpg') no-repeat center center;
+    background-size: cover;
+    color: #4A403A;
+}
+
+.header {
+    text-align: center;
+    padding: 20px 0;
+    background-color: rgba(255, 245, 235, 1);
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 3em;
+    color: #8B5E3C;
+}
+
+.header h3 {
+    margin: 0;
+    font-size: 1.2em;
+    color: #A68A64;
+}
+
+.container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #e6d8b3;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1, h3 {
+    text-align: center;
+    color: #6b4423;
+}
+
+h2 {
+    text-align: center;
+    color: #6b4423;
+}
+
+.login {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: rgba(255, 245, 235, 0.95);
+    border-radius: 10px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 5px;
+    color: #4A403A;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"] {
+    padding: 10px;
+    border: 1px solid #C2B280;
+    border-radius: 5px;
+    background-color: #FAF3E0;
+    font-size: 1em;
+    outline: none;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #8B5E3C;
+}
+
+button, .login-button {
+    width: 100%;
+    padding: 10px;
+    background-color: #8a5d3b;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover, .login-button:hover {
+    background-color: #6b4423;
+}
+
+.error-message {
+    color: #d9534f;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+a {
+    color: #8a5d3b;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+p{
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+        margin: 20px;
+    }
+
+    .login {
+        margin: 20px;
+        padding: 15px;
+    }
+
+    .login-button {
+        width: 100%;
+        margin: 0;
+    }
+}

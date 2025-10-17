@@ -1,0 +1,190 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f1e1; 
+    color: #3a3a3a;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.main-content {
+    min-height: calc(100vh - 80px); 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.header {
+    background-color: #6b4f3d; 
+    color: #fff;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    flex-direction: column;  
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 24px;
+    margin: 0;
+    margin-bottom: 10px; 
+}
+
+.header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    justify-content: center; 
+}
+
+.header nav a {
+    color: #fff;
+    font-size: 16px;
+    padding: 10px 15px;
+    transition: background-color 0.3s;
+    border-radius: 5px;
+}
+
+.header nav a:hover {
+    background-color: #d0b49f; 
+}
+
+
+.laporan-analisis {
+    padding: 40px 20px;
+}
+
+.laporan-analisis h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.laporan-analisis p {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.table-container {
+    margin-bottom: 30px;
+}
+
+.laporan-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.laporan-table th, .laporan-table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.laporan-table th {
+    background-color: #6b4f3d; 
+    color: #fff;
+}
+
+.laporan-table td {
+    background-color: #f9f9f9;
+}
+
+.laporan-table tr:hover td {
+    background-color: #d0b49f; 
+}
+
+
+.download-options {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.download-options button {
+    background-color: #6b4f3d; 
+    color: white;
+    padding: 12px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0 10px;
+    transition: background-color 0.3s;
+}
+
+.download-options button:hover {
+    background-color: #a67f4d; 
+}
+
+.download-options button:focus {
+    outline: none;
+}
+
+.cta-button {
+    background-color: #6b4f3d; 
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #d0b49f; 
+}
+
+footer {
+    background-color: #6b4f3d; 
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .header nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .laporan-analisis h2 {
+        font-size: 28px;
+    }
+
+    .laporan-analisis p {
+        font-size: 16px;
+    }
+
+    .laporan-table th, .laporan-table td {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .cta-button {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+}

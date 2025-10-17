@@ -1,0 +1,123 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f0e6;
+    color: #3f3b32;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background-color: #5a4747;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.header nav ul {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.header nav ul li {
+    margin: 0 10px;
+}
+
+.header nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.header nav ul li a:hover {
+    background-color: #7b5e5e;
+}
+
+.checkout-penjualan {
+    padding: 40px 0;
+}
+
+.checkout-penjualan h2 {
+    text-align: center;
+    color: #4b423e;
+}
+
+.checkout-form {
+    background-color: #e8dcc4;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.checkout-form form {
+    display: grid;
+    gap: 15px;
+}
+
+.checkout-form label {
+    color: #4b423e;
+    font-weight: bold;
+}
+
+.checkout-form input, .checkout-form select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.checkout-form .cta-button {
+    background-color: #9c7d6b;
+    color: white;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.checkout-form .cta-button:hover {
+    background-color: #7b5e5e;
+}
+
+.table-container {
+    background-color: #f3f0e6;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.sales-history-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.sales-history-table th, .sales-history-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.sales-history-table th {
+    background-color: #9c7d6b;
+    color: white;
+}
+
+.sales-history-table tr:hover {
+    background-color: #f1e9db;
+}
+
+footer {
+    background-color: #5a4747;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
