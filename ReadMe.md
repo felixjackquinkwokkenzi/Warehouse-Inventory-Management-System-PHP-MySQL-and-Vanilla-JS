@@ -1,4 +1,4 @@
-# 🔍 Full Project Analysis
+# 🔍 Full Project Explanation
 
 ## 🧩 Overview
 
